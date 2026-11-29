@@ -1,0 +1,59 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+:root {
+  --bg-page: #faf6ef;
+  --bg-surface: #ffffff;
+  --bg-sand: #f1eadd;
+  --ink-olive: #1e2b22;
+  --ink-muted: #546158;
+  --accent-terracotta: #b85d3b;
+  --accent-ochre: #b68938;
+  --accent-sage: #2e563f;
+  --border-warm: #e4dccb;
+}
+
+html {
+  background-color: var(--bg-page);
+  color: var(--ink-olive);
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg-page);
+  color: var(--ink-olive);
+  font-family: var(--font-sans), system-ui, -apple-system, sans-serif;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-editorial {
+  font-family: var(--font-fraunces), Georgia, serif;
+}
+
+/* Pulizia popup Leaflet */
+.leaflet-container {
+  font-family: var(--font-sans), system-ui, sans-serif;
+  z-index: 1;
+}
+
+.leaflet-popup-content-wrapper {
+  border-radius: 16px;
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid #e4dccb;
+}
+
+.leaflet-popup-content {
+  margin: 0;
+  min-width: 220px;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+  }
+}
