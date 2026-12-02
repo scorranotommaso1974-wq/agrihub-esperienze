@@ -17,6 +17,8 @@ export interface GiornataRaccolto {
   desc: string;
   descEn: string;
   prodotti: string[];
+  cosaPortare: string[];
+  cosaPortareEn: string[];
   foto: string;
   note: string;
   noteEn: string;
@@ -42,6 +44,8 @@ export const GIORNATE_RACCOLTO: GiornataRaccolto[] = [
     descEn:
       "Hand-pick sweet heirloom apricots during the cool morning hours and take home up to 3 kg straight from the orchard.",
     prodotti: ["Albicocche varietà locale", "Marmellata artigianale"],
+    cosaPortare: ["Scarpe chiuse comode", "Cappellino e crema solare", "Borraccia d'acqua", "Cestino o cassetta rigida per non schiacciare i frutti"],
+    cosaPortareEn: ["Closed comfortable shoes", "Sun hat & sunscreen", "Water bottle", "Rigid basket or crate to protect ripe fruit"],
     foto: "https://tevlgufdcqshlbvwfhey.supabase.co/storage/v1/object/public/agri.assets/frutteto_360.jpg",
     note: "Disponibile per 2–3 settimane a giugno. Prenotazione consigliata.",
     noteEn: "Available for 2–3 weeks in June. Advance booking recommended.",
@@ -64,6 +68,8 @@ export const GIORNATE_RACCOLTO: GiornataRaccolto[] = [
     descEn:
       "Step into Taviano's carnation greenhouses at sunrise when the scent peaks. Learn stem cutting and compose your own fresh bouquet.",
     prodotti: ["Garofano reciso", "Essenze floreali"],
+    cosaPortare: ["Abiti leggeri e traspiranti", "Scarpe comode da campagna", "Borraccia d'acqua", "Smartphone/fotocamera per le foto all'alba"],
+    cosaPortareEn: ["Light breathable clothing", "Comfortable walking shoes", "Water bottle", "Camera or smartphone for sunrise photos"],
     foto: "https://tevlgufdcqshlbvwfhey.supabase.co/storage/v1/object/public/agri.assets/20260329_083223.jpg",
     note: "Ideale per famiglie, scuole e viaggiatori. Minimo 5 partecipanti.",
     noteEn: "Ideal for families, schools, and travellers. Min 5 guests.",
@@ -86,6 +92,8 @@ export const GIORNATE_RACCOLTO: GiornataRaccolto[] = [
     descEn:
       "Dig up Salento's prized golden-flesh Sieglinde potatoes directly from the iconic red soil. Fun and welcoming for families.",
     prodotti: ["Patata Sieglinde", "Patata Novella"],
+    cosaPortare: ["Scarpe chiuse che possono sporcarsi di terra rossa", "Guanti da giardinaggio leggeri", "Cappellino e acqua", "Borsa robusta o cassetta per il raccolto"],
+    cosaPortareEn: ["Closed shoes suitable for red soil", "Light gardening gloves", "Sun hat & water", "Sturdy tote bag or crate"],
     foto: "https://tevlgufdcqshlbvwfhey.supabase.co/storage/v1/object/public/agri.assets/20260404_130240.jpg",
     note: "Attività amatissima dai bambini. Portate cappello e scarpe comode.",
     noteEn: "Family-friendly activity. Bring sun hats and comfortable shoes.",
@@ -108,6 +116,8 @@ export const GIORNATE_RACCOLTO: GiornataRaccolto[] = [
     descEn:
       "Harvest tender heirloom Salento purple eggplants and learn how custodian farmers protect this rare Slow Food variety.",
     prodotti: ["Melanzana viola salentina", "Melanzana tonda"],
+    cosaPortare: ["Scarpe chiuse e pantaloni comodi", "Guanti leggeri (il calice ha piccole spine)", "Cappellino e borraccia", "Borsa di tela riutilizzabile"],
+    cosaPortareEn: ["Closed shoes & comfortable trousers", "Light gloves (calyx has small spines)", "Sun hat & water bottle", "Reusable cloth tote"],
     foto: "https://tevlgufdcqshlbvwfhey.supabase.co/storage/v1/object/public/immagini-ricette/download%20(26).jpg",
     note: "Varietà storica custodita in campo aperto.",
     noteEn: "Heirloom biodiversity variety grown in open fields.",
@@ -130,6 +140,8 @@ export const GIORNATE_RACCOLTO: GiornataRaccolto[] = [
     descEn:
       "Salento's iconic summer ritual: pick sun-ripened tomatoes at dawn, prepare traditional sauce together, and take home your jars.",
     prodotti: ["Pomodoro locale", "Conserva artigianale", "Colazione salentina"],
+    cosaPortare: ["Grembiule o t-shirt comoda da cucina", "Scarpe chiuse antiscivolo", "Cappellino per la raccolta in campo", "Borsa termica o scatola per riportare i barattoli"],
+    cosaPortareEn: ["Apron or casual kitchen t-shirt", "Closed non-slip shoes", "Sun hat for field picking", "Box or tote to carry home your jars"],
     foto: "https://tevlgufdcqshlbvwfhey.supabase.co/storage/v1/object/public/immagini-ricette/download%20(23).jpg",
     note: "Mezza giornata completa. Prenotazione almeno 5 giorni prima.",
     noteEn: "Half-day experience. Please book at least 5 days in advance.",
@@ -152,6 +164,8 @@ export const GIORNATE_RACCOLTO: GiornataRaccolto[] = [
     descEn:
       "Harvest sweet, fleshy Salento cornetto peppers — ideal roasted, preserved in olive oil, or cooked in traditional pittule.",
     prodotti: ["Peperone cornetto rosso e giallo", "Peperoncino locale"],
+    cosaPortare: ["Guanti leggeri (soprattutto per i peperoncini)", "Scarpe da ginnastica chiuse", "Cappellino e borraccia", "Borsa in tela per gli ortaggi"],
+    cosaPortareEn: ["Light gloves (especially for hot chillies)", "Closed sneakers", "Sun hat & water bottle", "Cloth bag for vegetables"],
     foto: "/images/salento-esperienze-hero.jpg",
     note: "Consigliati guanti leggeri per i peperoncini piccanti.",
     noteEn: "Light gloves recommended for hot chilli varieties.",
@@ -174,6 +188,8 @@ export const GIORNATE_RACCOLTO: GiornataRaccolto[] = [
     descEn:
       "Visit local wheat fields and an artisanal bakery, ending with a tasting of crunchy friselle topped with fresh tomatoes and PDO olive oil.",
     prodotti: ["Friselle di grano locale", "Olio EVO DOP", "Pomodoro fresco"],
+    cosaPortare: ["Scarpe comode da cammino (campo + forno)", "Cappellino e crema solare", "Borraccia d'acqua fresca", "Borsa in tela per la confezione omaggio e l'olio EVO"],
+    cosaPortareEn: ["Comfortable walking shoes (field + bakery)", "Sun hat & sunscreen", "Fresh water bottle", "Tote bag for your gift pack & EVO olive oil"],
     foto: "/images/salento-esperienze-hero.jpg",
     note: "Esperienza gastronomica completa ideale per visitatori.",
     noteEn: "Complete culinary itinerary ideal for international visitors.",
@@ -196,6 +212,8 @@ export const GIORNATE_RACCOLTO: GiornataRaccolto[] = [
     descEn:
       "Discover classic red and rare Salento yellow watermelons side by side, learn to test ripeness by sound, and taste right in the field.",
     prodotti: ["Anguria gialla salentina", "Anguria rossa", "Melone"],
+    cosaPortare: ["Cappellino, occhiali da sole e crema solare", "Scarpe chiuse comode", "Borraccia d'acqua", "Borsa robusta o cassetta in auto per trasportare l'anguria"],
+    cosaPortareEn: ["Sun hat, sunglasses & sunscreen", "Closed comfortable shoes", "Water bottle", "Sturdy crate in car for carrying watermelons"],
     foto: "https://tevlgufdcqshlbvwfhey.supabase.co/storage/v1/object/public/agri.assets/20260404_132223.jpg",
     note: "Esperienza conviviale perfetta per famiglie in vacanza.",
     noteEn: "Convivial morning experience ideal for holidaying families.",
@@ -218,6 +236,8 @@ export const GIORNATE_RACCOLTO: GiornataRaccolto[] = [
     descEn:
       "Guided grape harvest with shears provided, discovering Salento grape varieties followed by a rustic breakfast under the pergola.",
     prodotti: ["Uva Italia", "Uva Regina", "Colazione salentina"],
+    cosaPortare: ["Scarpe da trekking o ginnastica chiuse", "Abiti comodi (forbici e cesti forniti in campo)", "Cappellino e borraccia", "Fazzoletti umidificati per le mani"],
+    cosaPortareEn: ["Closed sneakers or walking shoes", "Casual clothes (shears & baskets provided)", "Sun hat & water bottle", "Hand wipes"],
     foto: "https://tevlgufdcqshlbvwfhey.supabase.co/storage/v1/object/public/agri.assets/20260411_192009.jpg",
     note: "Adatta a grandi e piccoli. Forbici e cesti forniti in campo.",
     noteEn: "Suitable for all ages. Shears and baskets provided.",
@@ -241,6 +261,8 @@ export const GIORNATE_RACCOLTO: GiornataRaccolto[] = [
     descEn:
       "Double harvest of prized Dottato figs and prickly pears: learn safe harvesting with tongs and enjoy an open-air tasting.",
     prodotti: ["Fico Dottato", "Fico d'India rosso e bianco"],
+    cosaPortare: ["Guanti robusti da lavoro (pinze fornite in campo)", "Pantaloni lunghi e scarpe chiuse", "Cappellino e borraccia", "Contenitore rigido per i fichi maturi"],
+    cosaPortareEn: ["Sturdy work gloves (tongs provided)", "Long trousers & closed shoes", "Sun hat & water bottle", "Rigid container for soft figs"],
     foto: "https://tevlgufdcqshlbvwfhey.supabase.co/storage/v1/object/public/agri.assets/frutto%20del%20fico.jpg",
     note: "Pinze fornite dal produttore; consigliati guanti robusti.",
     noteEn: "Harvesting tongs provided; sturdy gloves recommended.",
@@ -263,6 +285,8 @@ export const GIORNATE_RACCOLTO: GiornataRaccolto[] = [
     descEn:
       "Small, intensely fragrant pears you will never find in supermarkets: hand-pick ancient local cultivars preserved in Taviano.",
     prodotti: ["Pere locali varietà antiche", "Confettura artigianale"],
+    cosaPortare: ["Scarpe chiuse comode da frutteto", "Cappellino e borraccia d'acqua", "Borsa di tela o cestino per la frutta"],
+    cosaPortareEn: ["Closed orchard walking shoes", "Sun hat & water bottle", "Cloth tote or fruit basket"],
     foto: "https://tevlgufdcqshlbvwfhey.supabase.co/storage/v1/object/public/agri.assets/pero%20selvatico.jpg",
     note: "Produzione limitata: prenotazione consigliata.",
     noteEn: "Limited seasonal harvest: advance booking advised.",

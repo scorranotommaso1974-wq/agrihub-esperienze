@@ -259,6 +259,23 @@ export function RaccoltoClient() {
                 <p className="mt-3 text-xs font-semibold text-[#1e2b22]">
                   {lang === "en" ? g.quotaEn : g.quota}
                 </p>
+
+                {/* Cosa consigliamo di portare (feedback studenti) */}
+                <div className="mt-3 rounded-xl border border-[#e4dccb] bg-[#faf6ef] p-3">
+                  <p className="text-[10px] font-bold tracking-wider text-[#2e563f] uppercase">
+                    {t("Cosa consigliamo di portare:", "What to bring:")}
+                  </p>
+                  <ul className="mt-1.5 space-y-1 text-[11px] leading-snug text-[#4b584f]">
+                    {(lang === "en" ? g.cosaPortareEn : g.cosaPortare).map(
+                      (item) => (
+                        <li key={item} className="flex items-start gap-1.5">
+                          <span className="mt-0.5 text-[#b85d3b]">•</span>
+                          <span>{item}</span>
+                        </li>
+                      )
+                    )}
+                  </ul>
+                </div>
               </div>
 
               <button

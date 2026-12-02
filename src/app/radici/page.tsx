@@ -1,5 +1,6 @@
 import { getSupabaseAdmin } from "@/lib/supabase/admin";
 import { RadiciClient, type SapereLocale } from "@/components/radici/RadiciClient";
+import { RicettarioSalentino } from "@/components/radici/RicettarioSalentino";
 
 export const dynamic = "force-dynamic";
 
@@ -24,5 +25,10 @@ export default async function RadiciPage() {
     }
   }
 
-  return <RadiciClient saperi={saperi} />;
+  return (
+    <>
+      <RadiciClient saperi={saperi} />
+      <RicettarioSalentino />
+    </>
+  );
 }
