@@ -13,6 +13,7 @@ import {
   PlayCircle,
   Check,
   Sprout,
+  ShieldAlert,
 } from "lucide-react";
 
 export function RicettarioSalentino() {
@@ -44,23 +45,42 @@ export function RicettarioSalentino() {
             <ChefHat className="h-4 w-4" />
             <span>
               {t(
-                "Dalla Terra alla Tavola · Idea degli Studenti Beta Tester",
-                "From Field to Table · Co-Designed with Students"
+                "Dalla Terra alla Tavola · Cultivar & Prati Edibili Sicuri",
+                "From Field to Table · Cultivars & Safe Edible Meadows"
               )}
             </span>
           </div>
           <h2 className="font-editorial mt-2 text-2xl font-semibold text-[#1e2b22] sm:text-3xl">
             {t(
-              "Ricettario Tipico Salentino per Prodotto & Segreti dei Produttori",
-              "Salento Recipe Finder by Cultivar & Farmers' Tips"
+              "Ricettario Tipico Salentino per Prodotto & Erbe di Campo",
+              "Salento Recipe Finder by Cultivar & Edible Meadow Greens"
             )}
           </h2>
           <p className="mt-2 text-sm leading-relaxed text-[#546158]">
             {t(
-              "Seleziona uno o più prodotti raccolti a Taviano (Patata Sieglinde, Carota di Sant'Ippazio, Cavolo Mugnulo, Frisella, Olio EVO…): il portale ti propone subito le ricette tipiche con i consigli e i video dei produttori locali.",
+              "Seleziona uno o più prodotti raccolti a Taviano (Patata Sieglinde, Carota di Sant'Ippazio, Cavolo Mugnulo, Erbe di Campo coltivate, Frisella, Olio EVO…): il portale ti propone subito le ricette tipiche con i consigli e i video dei produttori locali.",
               "Select one or more Salento ingredients you harvested or bought in Taviano: discover authentic family recipes with step-by-step guides, farmers' secrets, and producer videos."
             )}
           </p>
+        </div>
+
+        {/* Avviso Sicurezza Prati Edibili — Zero Fai-da-Te */}
+        <div className="mt-5 flex items-start gap-3 rounded-2xl border-2 border-[#d97706]/45 bg-[#fffbeb] p-4 text-xs leading-relaxed text-[#78350f]">
+          <ShieldAlert className="mt-0.5 h-5 w-5 shrink-0 text-[#b45309]" />
+          <div>
+            <p className="font-bold text-[#92400e] uppercase">
+              {t(
+                "Sicurezza sui Prati Edibili & Erbe Spontanee — No al Fai-da-Te",
+                "Edible Meadow Safety Notice — Never Forage Unsupervised"
+              )}
+            </p>
+            <p className="mt-1">
+              {t(
+                "Proprio come per i funghi, alcune piante selvatiche del Mediterraneo sono tossiche e facilmente confondibili con le specie commestibili. Non raccogliere né consumare mai erbe spontanee in autonomia o affidandoti ad app fotografiche: scegli sempre erbe provenienti da prati edibili coltivati e tracciati al Mercato di Taviano oppure partecipa esclusivamente a passeggiate botaniche guidate da esperti abilitati.",
+                "Just like wild mushrooms, several Mediterranean wild plants are toxic and can closely resemble edible greens. Never pick or eat wild plants on your own or rely on photo-ID apps: always buy traced cultivated greens from local Taviano growers or join guided walks led by certified botanists."
+              )}
+            </p>
+          </div>
         </div>
 
         {/* Selettore Prodotti */}

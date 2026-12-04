@@ -15,6 +15,7 @@ export interface RicettaSalentina {
   passaggiEn: string[];
   segretoProduttore: string;
   segretoProduttoreEn: string;
+  pratoEdibile?: boolean;
   videoUrl?: string;
 }
 
@@ -22,6 +23,7 @@ export const PRODOTTI_FILTRO_RICETTE = [
   { id: "Patata Sieglinde DOP", it: "Patata Sieglinde DOP", en: "Sieglinde Potato" },
   { id: "Carota di Sant'Ippazio", it: "Carota di Sant'Ippazio", en: "Sant'Ippazio Carrot" },
   { id: "Cavolo Mugnulo", it: "Cavolo Mugnulo", en: "Mugnulo Cabbage" },
+  { id: "Erbe di Campo (Prati Edibili)", it: "Erbe di Campo (Prati Edibili)", en: "Edible Field Greens" },
   { id: "Grano & Frisella", it: "Grano & Frisella", en: "Wheat & Frisella" },
   { id: "Olio EVO", it: "Olio EVO", en: "Extra Virgin Olive Oil" },
   { id: "Pomodoro Salentino", it: "Pomodoro Salentino", en: "Salento Tomato" },
@@ -30,6 +32,129 @@ export const PRODOTTI_FILTRO_RICETTE = [
 ] as const;
 
 export const RICETTE_SALENTINE: RicettaSalentina[] = [
+  {
+    id: "fave-e-cicorie",
+    titolo: "Fae e Fogghie · Purè di Fave & Cicorie di Campo",
+    titoloEn: "Salento Fava Bean Purée & Field Chicory (Fae e Fogghie)",
+    prodottiChiave: ["Erbe di Campo (Prati Edibili)", "Olio EVO"],
+    produttore: "Prati Edibili Coltivati · Mercato di Taviano",
+    tempo: "45 min",
+    difficolta: "Facile",
+    difficoltaEn: "Easy",
+    descrizione:
+      "La regina indiscussa della tavola salentina: crema vellutata di fave decorticate locali sposata con l'amaro gentile delle cicorie di campo coltivate o raccolte in uscita guidata, completata con olio EVO a crudo.",
+    descrizioneEn:
+      "The undisputed icon of Salento peasant cuisine: velvety dried fava bean purée paired with gently bitter cultivated field chicory and drizzled with cold-pressed EVO olive oil.",
+    ingredienti: [
+      "400 g Fave secche decorticate salentine",
+      "600 g Cicorie di campo tracciate (cicureddhe coltivate)",
+      "1 Patata piccola (per cremosità naturale)",
+      "Olio EVO del Basso Salento, sale, pane tostato",
+    ],
+    ingredientiEn: [
+      "400 g Salento split dried fava beans",
+      "600 g traced cultivated field chicory",
+      "1 small potato (for silky texture)",
+      "Southern Salento EVO olive oil, salt, toasted bread",
+    ],
+    passaggi: [
+      "Metti in ammollo le fave per 6–8 ore, poi cuocile lentamente a fiamma bassa con poca acqua e la patata finché diventano una crema morbida (senza frullatore, girando col cucchiaio di legno).",
+      "Lessa a parte le cicorie di campo ben lavate in acqua leggermente salata per 8–10 minuti e scolale bene.",
+      "Servi metà piatto con il purè caldo di fave, metà con le cicorie e un giro generoso di olio EVO a crudo.",
+    ],
+    passaggiEn: [
+      "Soak fava beans for 6–8 hours, then simmer slowly with little water and the potato until they break down into a smooth purée.",
+      "Boil washed field chicory in lightly salted water for 8–10 minutes and drain well.",
+      "Plate half warm purée and half greens side by side, finishing with generous raw EVO olive oil.",
+    ],
+    segretoProduttore:
+      "Usa solo cicorie coltivate da produttori locali o verificate da un botanico: le foglie giovani hanno un aroma erbaceo dolce che equilibra perfettamente la crema di fave.",
+    segretoProduttoreEn:
+      "Always source traced farm-grown field chicory or greens verified on a guided botanical walk — young tender leaves balance the rich fava cream.",
+    pratoEdibile: true,
+  },
+  {
+    id: "paparina-nfucata",
+    titolo: "Paparina 'nfucata · Rosolaccio Stufato con Olive & Capperi",
+    titoloEn: "Braised Salento Poppy Greens with Black Olives (Paparina 'nfucata)",
+    prodottiChiave: ["Erbe di Campo (Prati Edibili)", "Olio EVO"],
+    produttore: "Agricoltori Custodi & Prati Edibili · Salento",
+    tempo: "25 min",
+    difficolta: "Facile",
+    difficoltaEn: "Easy",
+    descrizione:
+      "Antichissima ricetta della fitoalimurgia salentina a base di foglie tenere di papavero da campo (coltivate in aiuole didattiche o certificate da esperti), stufate coperte ('nfucate') con olive nere celline e olio EVO.",
+    descrizioneEn:
+      "An ancient Salento culinary treasure using tender cultivated field-poppy leaves gently braised under a lid ('nfucate') with black olives and EVO olive oil.",
+    ingredienti: [
+      "600 g Foglie tenere di Paparina (rosolaccio da prato edibile tracciato)",
+      "100 g Olive nere salentine (Cellina di Nardò)",
+      "1 cucchiaio capperi dissalati, 1 spicchio d'aglio",
+      "Olio EVO DOP, peperoncino dolce o piccante",
+    ],
+    ingredientiEn: [
+      "600 g tender traced field-poppy greens (paparina)",
+      "100 g Salento black olives",
+      "1 tbsp rinsed capers, 1 garlic clove",
+      "PDO EVO olive oil, mild or hot chilli",
+    ],
+    passaggi: [
+      "Lava accuratamente le foglie tenere di paparina e lasciale leggermente umide.",
+      "In un tegame largo scalda olio EVO con aglio intero e olive nere, poi unisci la paparina, i capperi e copri subito con il coperchio.",
+      "Lascia stufare dolcemente per 12–15 minuti senza aggiungere acqua, finché le foglie risultano morbide e saporite.",
+    ],
+    passaggiEn: [
+      "Wash the tender poppy leaves thoroughly and leave a little water clinging to them.",
+      "Warm EVO oil in a wide pan with whole garlic and black olives, add greens and capers, and cover tightly.",
+      "Braise gently for 12–15 minutes in their own moisture until silky and aromatic.",
+    ],
+    segretoProduttore:
+      "La paparina va scelta sempre da filiera sicura (prati edibili coltivati o uscite guidate da esperti botanici): in padella coperta conserva tutto il profumo della primavera salentina.",
+    segretoProduttoreEn:
+      "Always buy traced cultivated paparina or gather only with a certified botanist — covered braising locks in its sweet spring aroma.",
+    pratoEdibile: true,
+  },
+  {
+    id: "borragine-finocchietto-salento",
+    titolo: "Orecchiette & Frittata Rustica con Borragine e Finocchietto",
+    titoloEn: "Rustic Pasta or Frittata with Cultivated Borage & Wild Fennel",
+    prodottiChiave: ["Erbe di Campo (Prati Edibili)", "Olio EVO"],
+    produttore: "Aiuole Sensoriali & Orti Didattici · Taviano",
+    tempo: "30 min",
+    difficolta: "Facile",
+    difficoltaEn: "Easy",
+    descrizione:
+      "Due erbe aromatiche simbolo dei prati edibili coltivati del Salento: la borragine (dal profumo fresco di cetriolo) e il finocchietto, perfetti per condire la pasta fresca o preparare una frittata contadina.",
+    descrizioneEn:
+      "Two signature herbs of Salento's cultivated edible meadows: cucumber-scented borage and fragrant fennel fronds, wonderful tossed with pasta or folded into a rustic frittata.",
+    ingredienti: [
+      "300 g Foglie tenere di borragine da orto/prato coltivato",
+      "1 mazzetto di finocchietto (da filiera certificata)",
+      "4 uova fresche di masseria (oppure 320 g orecchiette)",
+      "Olio EVO, ricotta forte o pecorino, pepe nero",
+    ],
+    ingredientiEn: [
+      "300 g farm-grown borage leaves",
+      "1 bunch farm-grown fennel fronds",
+      "4 free-range farm eggs (or 320 g orecchiette)",
+      "EVO olive oil, aged pecorino, black pepper",
+    ],
+    passaggi: [
+      "Sbollenta brevemente borragine e finocchietto per 4 minuti in acqua salata (la cottura elimina la peluria naturale della borragine).",
+      "Strizza bene le erbe, tritale grossolanamente e ripassale in padella con un filo d'olio EVO.",
+      "Aggiungi le uova sbattute con pecorino per una frittata dorata, oppure salta direttamente le orecchiette al dente.",
+    ],
+    passaggiEn: [
+      "Blanch borage and fennel for 4 minutes in salted water (blanching softens borage's fine fuzz).",
+      "Squeeze dry, chop roughly, and sauté briefly in EVO olive oil.",
+      "Pour in whisked eggs and pecorino for a golden frittata, or toss directly with al dente orecchiette.",
+    ],
+    segretoProduttore:
+      "Attenzione: in natura alcune piante tossiche (come la mandragola o la cicuta) possono somigliare a borragine e finocchietto! Usa sempre erbe coltivate nei prati edibili controllati o riconosciute da un botanico.",
+    segretoProduttoreEn:
+      "Safety note: toxic wild lookalikes exist for both borage and fennel! Always use farm-cultivated edible meadow herbs or expert-verified greens.",
+    pratoEdibile: true,
+  },
   {
     id: "pitta-patate-sieglinde",
     titolo: "Pitta di Patate Sieglinde alla Salentina",
